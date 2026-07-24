@@ -1,0 +1,5 @@
+set number as positive
+if the number is greater than 1
+   keep on entering numbers
+if the number is smaller than 1
+  show the largest numbers entered
