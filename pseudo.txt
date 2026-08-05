@@ -1,5 +1,27 @@
 set number as positive
 if the number is greater than 1
-   keep on entering numbers
-if the number is smaller than 1
-  show the largest numbers entered
+   enter next number
+if the number = 0
+  print all largest numbers entered by the user
+
+# algorithm 2
+set first_name = "usher"
+set input("enter your name")
+print(first_name + "Hello, World")
+
+# algorithm 3
+take abitrary number of integers
+set average abitrary numbers / number of integers
+print average
+
+# algorithm 4
+take grocery_list = list of groceries
+sort the grocery_list  in alphabetic order
+print the list of product still lest to be bought in alphabetic order
+
+# algorithm 5
+set x,y
+S= X+Y
+A = S/2
+P= X*Y
+print S, A, P
